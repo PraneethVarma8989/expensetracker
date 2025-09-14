@@ -1,0 +1,5 @@
+only admin can access viewAllUsers api
+email should be valid
+email, password, username are mandatory
+password should have a certain pattern
+passwords should not be shown in the response
